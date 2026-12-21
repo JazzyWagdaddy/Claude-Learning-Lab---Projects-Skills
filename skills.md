@@ -34,23 +34,3 @@ Here's an example of notes and the table I'd want back.
 **Reflection question:** A Skill holds procedural knowledge, the how of a task. A Project holds background knowledge, the what and who of a subject. Where's the line for something you do the same way every week, like formatting a status report?
 
 ---
-
-## Exercise 4: Connectors 
-
-**Goal:** Give Claude access to a live outside data sources instead of a file you handed it.
-
-> [!NOTE]
-> Your IT organization may manage which Connectors you can use, so we recommend that you scroll through the list of approved connectors.
-
-### Steps
-
-1. From your Claude desktop, click "Customize" on the sidebar, then the Connectors tab. 
-2. Since your IT organization manages which Connectors you can use, scroll through the list of approved connectors, and if there is one applicable to your role, click on **Connect**.
-
-**What to notice:** Claude didn't summarize a file you gave it. It pulled the actual current record. That's the core difference: Connectors read live systems. Projects and Skills only work with content you've directly provided.
-
-
-
----
-
-
