@@ -4,8 +4,6 @@
 
 You will build a Claude Project, test how chats and memory behave, and practice safe housekeeping. By the end you will know what changed in Projects this quarter and which settings to change before you load client material.
 
-> Facilitators: see [FACILITATOR.md](FACILITATOR.md) for timing, talking points, and known gaps.
-
 ## What you will do
 
 | Part | Minutes | Task |
